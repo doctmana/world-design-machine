@@ -16,3 +16,5 @@ Graph-first writing support for solo storytellers. This repository is currently 
 - `npm run test`
 - `npm run build`
 
+# world-design-machine
+42e5f9f485aa716ddd623768a72033e134c84327
